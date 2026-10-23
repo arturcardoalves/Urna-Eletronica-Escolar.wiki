@@ -6,6 +6,6 @@ A planilha permite preparar as informações necessárias ao cadastro dos votant
 
 ### 📥 Arquivos disponíveis
 
-**Modelo para preenchimento**
+**Modelo de Cadastro de Eleitores**
 
-[[📊 Baixar planilha de eleitores](https://chatgpt.com/c/COLE_O_LINK_AQUI)](COLE_O_LINK_AQUI)
+[📊 Baixar Planilha de Eleitores (CSV)](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Planilhas/Eleitores/modelo-eleitores.csv)
