@@ -1,4 +1,3 @@
-# APOIO
 ### Urna Eletrônica Escolar
 
 Bem-vindo à Central de Apoio do projeto **Urna Eletrônica Escolar**.
