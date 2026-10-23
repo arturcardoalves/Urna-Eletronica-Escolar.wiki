@@ -9,9 +9,3 @@ Os arquivos auxiliam no preenchimento das informações das chapas, seus integra
 **Modelo para preenchimento**
 
 [[📊 Baixar planilha de chapas](https://chatgpt.com/c/COLE_O_LINK_AQUI)](COLE_O_LINK_AQUI)
-
-**Exemplo preenchido**
-
-[[📋 Baixar exemplo de preenchimento](https://chatgpt.com/c/COLE_O_LINK_AQUI)](COLE_O_LINK_AQUI)
-
-*Recomenda-se conferir todas as informações antes de realizar a importação para o sistema.*
