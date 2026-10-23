@@ -1,13 +1,23 @@
 # 💻 Código Arduino
 
-Nesta seção está disponível o código utilizado na programação do teclado físico da Urna Eletrônica Escolar.
+Nesta seção está disponível o código de programação do teclado físico da Urna Eletrônica Escolar.
 
-A programação permite que o Arduino interprete os comandos das teclas e os envie ao computador, possibilitando a utilização dos botões numéricos e das funções **Branco, Corrige e Confirma**.
+O código permite que o Arduino interprete os comandos das teclas e os envie ao computador, incluindo os números de 0 a 9 e as funções Branco, Corrige e Confirma.
 
-### 📥 Download
+## 📥 Download
 
-**Código-fonte do teclado**
+**Código-fonte do Teclado — Arduino (.ino)**
 
-[[💻 Baixar código Arduino](https://chatgpt.com/c/COLE_O_LINK_AQUI)](COLE_O_LINK_AQUI)
+[📥 Baixar CODIGOTECLADO.ino](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Teclado/Codigo_Arduino/CODIGOTECLADO.ino)
 
-**Observação:** antes de gravar o código, verifique a compatibilidade da placa e as conexões utilizadas na montagem do teclado.
+---
+
+## ⚙️ Informações
+
+**Formato:** .ino
+
+**Plataforma:** Arduino IDE
+
+**Aplicação:** Teclado físico da urna eletrônica
+
+Antes de gravar o código, confira a compatibilidade da placa e as conexões elétricas do teclado.
