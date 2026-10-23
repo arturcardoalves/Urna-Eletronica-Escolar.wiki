@@ -6,6 +6,8 @@ Os arquivos auxiliam no preenchimento das informações das chapas, seus integra
 
 ### 📥 Arquivos disponíveis
 
-**Modelo para preenchimento**
+**Modelo de Cadastro de Chapas**
 
-[[📊 Baixar planilha de chapas](https://chatgpt.com/c/COLE_O_LINK_AQUI)](COLE_O_LINK_AQUI)
+[📊 Baixar Planilha Excel (XLSX)](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Planilhas/Chapas/modelo-chapas.xlsx)
+
+[📄 Baixar Planilha CSV](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Planilhas/Chapas/modelo-chapas.csv)
