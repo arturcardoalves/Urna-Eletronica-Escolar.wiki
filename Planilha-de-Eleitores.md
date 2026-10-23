@@ -8,4 +8,4 @@ A planilha permite preparar as informações necessárias ao cadastro dos votant
 
 **Modelo de Cadastro de Eleitores**
 
-[📊 Baixar Planilha de Eleitores (CSV)](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Planilhas/Eleitores/modelo-eleitores.csv)
+[📊 Baixar Planilha de Eleitores — Microsoft Excel (.xlsx)](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Planilhas/Eleitores/modelo-eleitores.xlsx)
