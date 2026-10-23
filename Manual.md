@@ -6,9 +6,11 @@ O documento reúne informações técnicas, instruções operacionais e orienta�
 
 ### 📥 Download do Manual
 
-**Manual da Urna Eletrônica Escolar — Versão 2.5.3**
+**📘 Manual da Urna Eletrônica Escolar — Versão 2.5.3**
 
-[📘 Visualizar ou Baixar Manual em PDF](arquivos/Manual/Manual_Urna_Escolar_2.5.3_Final.pdf)
+Consulte ou baixe o manual completo, contendo orientações de instalação, configuração e utilização do sistema.
+
+[📥 Baixar Manual Completo — PDF](https://raw.githubusercontent.com/wiki/arturcardoalves/Urna-Eletronica-Escolar/arquivos/Manual/Manual_Urna_Escolar_2.5.3_Final.pdf)
 
 **Informações do arquivo:**
 
