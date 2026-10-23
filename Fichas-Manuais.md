@@ -1,13 +1,5 @@
 # 📋 Fichas Manuais
 
-Nesta seção estão disponíveis os modelos de fichas manuais desenvolvidos como materiais complementares de apoio à organização e à realização das eleições estudantis.
-
-Os documentos podem ser utilizados para registro, conferência e organização de informações, conforme a finalidade de cada ficha.
-
-Os modelos são disponibilizados em formato apropriado para impressão e preenchimento.
-
-# 📋 Fichas Manuais
-
 Nesta seção estão disponíveis os arquivos para geração e impressão das fichas manuais de apoio à eleição.
 
 O sistema disponibiliza duas formas de impressão: em lote ou individualmente, mediante confirmação pela tecla Enter.
